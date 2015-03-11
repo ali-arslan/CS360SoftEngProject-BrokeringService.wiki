@@ -1,5 +1,6 @@
 Welcome to the CS360SoftEngProject-BrokeringService wiki!
 A repo has been setup on Github for the project and all members have been given push access. The master repository may be found at [here](https://github.com/ali-arslan/CS360SoftEngProject-BrokeringService). Copy paste the link below if your browser has disabled hot links.
+
 https://github.com/ali-arslan/CS360SoftEngProject-BrokeringService
 
 # Customer Information

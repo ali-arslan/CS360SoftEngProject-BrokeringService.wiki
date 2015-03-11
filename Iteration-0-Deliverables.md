@@ -9,7 +9,7 @@ Being cognizant of both the illegality of gambling and its societal repercussion
 The team envisions an HTML5 web app compatible with all screen sizes acting as the front end for a SAAS style back end implemented in rails. Low latency is cited as a particularly strong requirement due to the nature of quickly changing games. Low-Fi paper prototypes representing user stories were presented to all stake holders and, after some alterations, accepted as alpha stage indicative of the end product.
 
 <iframe src="https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/preview" width="640" height="480"></iframe>
-User stories have been added to pivotal tracker and sketches representing some of them are shown below.
+User stories have been added to the projects [pivotal tracker](google.com) and sketches representing some of them are shown below.
 
 
 A video of the customer explaining his background, motivation and requirements can be found [here](https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/view?usp=sharing).

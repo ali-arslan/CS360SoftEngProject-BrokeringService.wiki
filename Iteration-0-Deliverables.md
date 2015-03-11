@@ -12,3 +12,5 @@ User stories have been added to pivotal tracker and sketches representing some o
 
 A video of the customer explaining his background, motivation and requirements.
 https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/view?usp=sharing
+
+<iframe src="https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/preview" width="640" height="480"></iframe>

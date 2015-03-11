@@ -1,5 +1,5 @@
 Welcome to the CS360SoftEngProject-BrokeringService wiki!
-A repo has been setup on Github for the project and all members have been given push access. The master repository may be found at: 
+A repo has been setup on Github for the project and all members have been given push access. The master repository may be found at [here](https://github.com/ali-arslan/CS360SoftEngProject-BrokeringService). Copy paste the link below if your browser has disabled hot links.
 https://github.com/ali-arslan/CS360SoftEngProject-BrokeringService
 
 # Customer Information
@@ -11,7 +11,7 @@ The team envisions an HTML5 web app compatible with all screen sizes acting as t
 User stories have been added to pivotal tracker and sketches representing some of them are shown below.
 
 
-A video of the customer explaining his background, motivation and requirements.
-https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/view?usp=sharing
+A video of the customer explaining his background, motivation and requirements can be found [here](https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/view?usp=sharing).
+
 
 

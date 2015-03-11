@@ -16,5 +16,6 @@ User stories have been added to the projects [pivotal tracker](google.com) and s
 
 A video of the customer explaining his background, motivation and requirements can be found [here](https://drive.google.com/file/d/0By4GZTUSVqGQalc1bnJEMDZYTWs/view?usp=sharing).
 
+Note: Atif Riaz had no part in the completion of this deliverable.
 
 
